@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="keywords" content="HTML, CSS, JavaScript" />
+    <meta
+      name="description"
+      content="Website of my profile for potential employers"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script
+      src="https://kit.fontawesome.com/95dcb5360a.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body class="bg-ice d-flex flex-column min-vh-100">
+    <header>
+      <nav class="navbar navbar-dark bg-aqua">
+        <div class="container-fluid">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarToggleExternalContent"
+            aria-controls="navbarToggleExternalContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <h1 class="mx-auto text-sky fw-bold">Home</h1>
+        </div>
+      </nav>
+      <div
+        class="collapse"
+        id="navbarToggleExternalContent"
+        data-bs-theme="dark"
+      >
+        <div class="bg-pale d-flex flex-column flex-sm-row">
+          <a
+            href="index.html"
+            target=""
+            class="btn p-4 fw-bold bg-pale text-navi fs-5 rounded-0 border-0 button-hover button-active"
+            role="button"
+            >Home</a
+          >
+          <a
+            href="curriculumvitae.html"
+            target=""
+            class="btn p-4 fw-bold bg-pale text-navi fs-5 rounded-0 border-0 button-hover button-active"
+            role="button"
+            >CV</a
+          >
+          <a
+            href="ervaring.html"
+            target=""
+            class="btn p-4 fw-bold bg-pale text-navi fs-5 rounded-0 border-0 button-hover button-active"
+            role="button"
+            >Ervaring</a
+          >
+          <a
+            href="interesses.html"
+            target=""
+            class="btn p-4 fw-bold bg-pale text-navi fs-5 rounded-0 border-0 button-hover button-active"
+            role="button"
+            >Interesses</a
+          >
+          <a
+            href="contact.html"
+            target=""
+            class="btn p-4 fw-bold bg-pale text-navi fs-5 rounded-0 border-0 button-hover button-active"
+            role="button"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <div class="row my-3">
+        <div class="col my-3 p-5">
+          <img
+            class="img-fluid rounded-5"
+            src="IMG/Portrait.png"
+            alt="portrait"
+          />
+        </div>
+        <div class="col my-3 fs-4 align-content-center">
+          <p>
+            Mijn naam is Nic Timmermans.&nbspIk ben 27 en ik volg een graduaat
+            opleiding bij Thomas More.&nbspIk ben heel geïnteresseerd in alles
+            wat te maken heeft met verhaal.&nbspAls programmeur heb ik ervaring
+            in de XR-sector.
+          </p>
+        </div>
+      </div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 my-5">
+        <div class="col text-center">
+          <button
+            type="button"
+            class="start-button btn mb-3 p-4 fw-bold bg-aqua text-sky border-navi rounded-3 border-5 button-hover button-active"
+            onclick="location.href='curriculumvitae.html'"
+          >
+            <p>Curriculum Vitae</p>
+            <i class="fa-solid fa-address-card icon-size-l my-3"></i>
+          </button>
+        </div>
+        <div class="col text-center">
+          <button
+            type="button"
+            class="start-button btn mb-3 p-4 fw-bold bg-aqua text-sky border-navi rounded-3 border-5 button-hover button-active"
+            onclick="location.href='ervaring.html'"
+          >
+            <p>Ervaring</p>
+            <i class="fa-solid fa-briefcase icon-size-l my-3"></i>
+          </button>
+        </div>
+        <div class="col text-center">
+          <button
+            type="button"
+            class="start-button btn mb-3 p-4 fw-bold bg-aqua text-sky border-navi rounded-3 border-5 button-hover button-active"
+            onclick="location.href='interesses.html'"
+          >
+            <p>Interesses</p>
+            <i class="fa-solid fa-chess icon-size-l my-3"></i>
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="container-fluid bg-aqua mt-auto">
+      <div class="row text-center p-3">
+        <p class="col fs-5 fw-bold text-sky text-center mb-0">
+          Copyleft - Nic Timmermans
+        </p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

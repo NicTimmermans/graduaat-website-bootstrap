@@ -1,0 +1,116 @@
+:root{
+    --ice: #b0f7fa;
+    --pale: #71C8FF;
+    --sky: #00ddff;
+    --aqua: #0093ee;
+    --navi: #0176be;
+    --lime: #00ffc8;
+    --moss: #02aa69;
+}
+
+/* .text-white{
+    color: white !important;
+}
+.text-black{
+    color: black !important;
+} */
+.bg-ice{
+    background-color: var(--ice) !important;
+  }
+  .bg-pale{
+    background-color: var(--pale) !important;
+  }
+  .bg-sky{
+    background-color: var(--sky) !important;
+  }
+  .bg-aqua{
+    background-color: var(--aqua) !important;
+  }
+  .bg-navi{
+    background-color: var(--navi) !important;
+  }
+  .bg-lime{
+    background-color: var(--lime) !important;
+  }
+  .bg-moss{
+      background-color: var(--moss) !important;
+  }
+.text-ice{
+    color: var(--ice) !important;
+}
+.text-pale{
+    color: var(--pale) !important;
+}
+.text-sky{
+    color: var(--sky) !important;
+}
+.text-aqua{
+    color: var(--aqua) !important;
+}
+.text-navi{
+    color: var(--navi) !important;
+}
+.text-lime{
+    color: var(--lime) !important;
+}
+.text-moss{
+    border-color: var(--moss) !important;
+}
+.border-ice{
+    border-color: var(--ice) !important;
+}
+.border-pale{
+    border-color: var(--pale) !important;
+}
+.border-sky{
+    border-color: var(--sky) !important;
+}
+.border-aqua{
+    border-color: var(--aqua) !important;
+}
+.border-navi{
+    border-color: var(--navi) !important;
+}
+.border-lime{
+    border-color: var(--lime) !important;
+}
+.border-moss{
+    border-color: var(--moss) !important;
+}
+
+.button-hover:hover{
+    background-color: var(--lime) !important;
+    color: var(--moss) !important;
+    border-color: var(--moss) !important;
+}
+.button-active:active{
+    background-color: var(--lime) !important;
+    color: var(--moss) !important;
+    border-color: var(--moss) !important;
+}
+
+.icon-size-l{
+    font-size: 6ch !important;
+}
+
+.start-button{
+    font-size: 30px !important;
+    width: 300px !important;
+}
+.table-mythology{
+    border: solid 5px var(--navi) !important;
+}
+.table-mythology tr th{
+    border: solid 5px var(--navi) !important;
+    color: white !important;
+    background-color: var(--sky) !important;
+}
+.table-mythology tr td{
+    border: solid 5px var(--navi) !important;
+    background-color: var(--pale) !important;
+    color: white !important;
+}
+.contact-form-textarea{
+    min-height: 20vh !important;
+    max-height: 50vh !important;
+  }
